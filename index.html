@@ -3,85 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PABLO GONZÁLEZ | VIDEO EDITOR</title>
-<meta name="claude:search" content="Portfolio web de Pablo González, editor de video freelance. Tiene presentación, servicios, proceso de trabajo, términos y condiciones, galería de trabajos y contacto. Diseño oscuro con una línea de tiempo de edición y un timecode que avanza al scrollear. Similar a un portfolio de editor en Behance o Linktree.">
+<title>Pablo González | Editor de video</title>
+<meta name="claude:search" content="Portfolio web de Pablo González, editor de video freelance. Fondo negro, letras blancas en mayúsculas y detalles rojos, con una barra roja en movimiento tipo cinta de película. Tiene presentación, servicios, proceso, términos y condiciones, trabajos y contacto.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#101826;--panel:#172236;--line:#2a3955;--text:#e9ecf2;--muted:#93a0b8;--accent:#ff5a4e;--clip1:#3b6fd4;--clip2:#2a9d8f;--clip3:#c78a2c;
-  --head:"Bricolage Grotesque","Arial Narrow",Arial,sans-serif;--body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)
-}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f2f4f8;--panel:#e4e8f0;--line:#c5cddb;--text:#101826;--muted:#55627a;--accent:#e0392d;color-scheme:light}}
-:root[data-theme="dark"]{--bg:#101826;--panel:#172236;--line:#2a3955;--text:#e9ecf2;--muted:#93a0b8;--accent:#ff5a4e;color-scheme:dark}
+:root{--bg:#0a0a0a;--panel:#141414;--line:#2b2b2b;--text:#f4f2ee;--muted:#a3a09a;--red:#e1263a;
+  --head:"Anton","Impact","Arial Narrow",sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
-body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--body)}
+body{margin:0;background:var(--bg);color:var(--text);font:500 1rem/1.7 var(--body);text-transform:uppercase;letter-spacing:.03em}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
-.bar{max-width:1080px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.tc{font:600 .95rem/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent);letter-spacing:.04em;min-width:7.5em}
-nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto}
-nav a{text-decoration:none;color:var(--muted);font-size:.95rem;padding:4px 0}
-nav a:hover{color:var(--text)}
-.track{height:3px;background:var(--line);position:relative}
-.track i{position:absolute;left:0;top:0;height:100%;width:0;background:var(--accent)}
+.bar{max-width:1080px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap}
+.brand{font:400 1.3rem/1 var(--head);letter-spacing:.04em}
+.brand i{color:var(--red);font-style:normal}
+.tc{font:700 .85rem/1 ui-monospace,Menlo,monospace;color:var(--red);letter-spacing:.06em}
+nav{display:flex;gap:4px 20px;flex-wrap:wrap;margin-left:auto}
+nav a{text-decoration:none;color:var(--muted);font-size:.8rem;font-weight:700;letter-spacing:.12em;padding:4px 0}
+nav a:hover{color:var(--red)}
+.track{height:3px;background:var(--line)}
+.track i{display:block;height:100%;width:0;background:var(--red)}
 main{max-width:1080px;margin:0 auto;padding:0 20px}
-section{padding:88px 0 8px}
-h1,h2,h3{font-family:var(--head);margin:0;line-height:1.05;letter-spacing:-.02em}
-h1{font-size:clamp(3rem,11vw,7.5rem);font-weight:800}
-h2{font-size:clamp(1.9rem,5vw,3rem);font-weight:700;margin-bottom:28px}
-h3{font-size:1.25rem;font-weight:700;margin-bottom:6px;letter-spacing:-.01em}
-p{margin:0 0 1em;max-width:62ch}
+section{padding:96px 0 8px}
+h1,h2,h3{font-family:var(--head);font-weight:400;margin:0;line-height:1}
+h1{font-size:clamp(4rem,17vw,11rem);letter-spacing:.01em}
+h2{font-size:clamp(2.4rem,7vw,4rem);margin-bottom:32px}
+h2::after{content:"";display:block;width:56px;height:5px;background:var(--red);margin-top:14px}
+h3{font-size:1.5rem;letter-spacing:.03em;margin-bottom:8px}
+p{margin:0 0 1em;max-width:62ch;color:var(--text)}
 .muted{color:var(--muted)}
-#inicio{padding-top:64px}
-.role{font:500 1.25rem var(--head);color:var(--muted);margin:14px 0 28px}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:56px}
-.btn{display:inline-block;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:600;border:1px solid var(--line)}
-.btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
-.tl{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px;display:grid;gap:8px;overflow:hidden}
-.row{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center}
-.row b{font:600 .75rem ui-monospace,Menlo,monospace;color:var(--muted)}
-.lane{display:flex;gap:4px;height:34px}
-.lane span{border-radius:4px;font-size:.75rem;line-height:34px;padding:0 10px;color:#fff;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.v1 span{background:var(--clip1)}.v2 span{background:var(--clip2)}.a1 span{background:var(--clip3)}
-.gap{background:transparent!important}
-.head{position:absolute;top:0;bottom:0;left:56px;width:2px;background:var(--accent);animation:sweep 2.6s cubic-bezier(.6,0,.2,1) 1 both}
-.head::before{content:"";position:absolute;top:0;left:-5px;border:6px solid transparent;border-top:9px solid var(--accent);border-bottom:0}
-@keyframes sweep{from{left:56px}to{left:calc(100% - 14px)}}
-.about{display:grid;gap:8px}
-.list{display:grid;gap:0;border-top:1px solid var(--line)}
-.item{padding:22px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:8px 32px}
-.item p{margin:0}
-.steps{counter-reset:s;display:grid;gap:0;border-left:2px solid var(--line);margin-left:6px}
-.step{position:relative;padding:0 0 28px 28px}
-.step::before{counter-increment:s;content:counter(s);position:absolute;left:-15px;top:0;width:28px;height:28px;border-radius:50%;background:var(--bg);border:2px solid var(--accent);font:700 .8rem/24px var(--head);text-align:center}
-.step p{margin:0}
-.tyc{display:grid;gap:20px}
-.tyc div{border-left:3px solid var(--line);padding-left:16px}
-.tyc p{margin:0}
+#inicio{padding-top:72px;padding-bottom:56px}
+.role{font:700 clamp(1.1rem,3vw,1.6rem) var(--body);color:var(--red);letter-spacing:.5em;margin:18px 0 36px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:16px 34px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--text);letter-spacing:.06em}
+.btn.main{background:var(--red);border-color:var(--red);color:#0a0a0a}
+.btn:hover{transform:translateY(-2px)}
+.strip{border-top:0;background:var(--bg)}
+.holes{height:14px;background:repeating-linear-gradient(90deg,var(--text) 0 20px,transparent 20px 40px) 0 0/100% 10px no-repeat}
+.band{background:var(--red);color:#0a0a0a;overflow:hidden;white-space:nowrap;padding:14px 0}
+.run{display:inline-flex;animation:run 28s linear infinite}
+.run span{font:400 2.1rem/1 var(--head);letter-spacing:.03em;padding-right:24px}
+.run b{font:400 1.6rem/1 var(--head);padding-right:24px}
+@keyframes run{to{transform:translateX(-50%)}}
+.list{border-top:1px solid var(--line)}
+.item{padding:26px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:70px minmax(0,260px) 1fr;gap:8px 28px;align-items:start}
+.item em{font:400 2.2rem/1 var(--head);color:var(--red);font-style:normal}
+.item p{margin:0;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.step{border:1px solid var(--line);background:var(--panel);padding:22px;border-radius:8px}
+.step em{display:block;font:400 2.6rem/1 var(--head);color:var(--red);font-style:normal;margin-bottom:12px}
+.step p{margin:0;color:var(--muted)}
+.tyc{display:grid;gap:22px}
+.tyc div{border-left:4px solid var(--red);padding-left:18px}
+.tyc p{margin:0;color:var(--muted)}
 .works{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
 .work{display:block;text-decoration:none;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}
-.thumb{aspect-ratio:16/9;display:grid;place-items:center;background:linear-gradient(135deg,var(--clip1),var(--bg));font:700 2rem var(--head);color:rgba(255,255,255,.85)}
-.work.vert .thumb{aspect-ratio:9/16;max-height:340px;background:linear-gradient(160deg,var(--clip2),var(--bg))}
-.work div.cap{padding:12px 14px}
-.work h3{font-size:1.05rem;margin:0}
-.work .muted{font-size:.9rem}
-.work:hover{border-color:var(--accent)}
-.contact{font:700 clamp(1.6rem,5vw,2.6rem)/1.2 var(--head);word-break:break-word}
-.contact a{text-decoration-color:var(--accent);text-underline-offset:6px}
-footer{max-width:1080px;margin:80px auto 0;padding:20px 20px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
-@media (max-width:640px){.item{grid-template-columns:1fr}nav{margin-left:0}section{padding-top:64px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.head{animation:none;left:calc(100% - 14px)}}
+.work:hover{border-color:var(--red)}
+.thumb{aspect-ratio:16/9;display:grid;place-items:center;background:linear-gradient(135deg,#2a0a0f,#0a0a0a);font:400 3rem var(--head);color:var(--red);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.work.vert .thumb{aspect-ratio:9/16;max-height:360px}
+.cap{padding:14px 16px}
+.cap h3{font-size:1.2rem;margin:0 0 2px}
+.cap span{font-size:.8rem;color:var(--muted);font-weight:700;letter-spacing:.1em}
+.contact{font:400 clamp(1.8rem,6vw,3.4rem)/1.1 var(--head);word-break:break-word;text-transform:none}
+.contact a{text-decoration-color:var(--red);text-underline-offset:8px;text-decoration-thickness:3px}
+footer{max-width:1080px;margin:90px auto 0;padding:20px 20px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem;letter-spacing:.1em}
+@media (max-width:640px){.item{grid-template-columns:50px 1fr}.item p{grid-column:1/-1}nav{margin-left:0}section{padding-top:64px}.run span{font-size:1.6rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.run{animation:none}}
 </style>
 </head>
 <body>
 <header>
   <div class="bar">
+    <span class="brand">PABLO<i>.</i>GONZÁLEZ</span>
     <span class="tc" id="tc" aria-hidden="true">00:00:00:00</span>
     <nav aria-label="Secciones">
       <a href="#inicio">Inicio</a><a href="#sobre-mi">Sobre mí</a><a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#tyc">T&amp;C</a><a href="#trabajos">Trabajos</a><a href="#contacto">Contacto</a>
@@ -92,42 +91,41 @@ footer{max-width:1080px;margin:80px auto 0;padding:20px 20px 40px;border-top:1px
 
 <main>
 <section id="inicio">
-  <p class="muted">PORTFOLIO 2026</p>
-  <h1>Pablo González</h1>
-  <p class="role">Editor de video</p>
+  <p class="muted">Portfolio 2026</p>
+  <h1>Pablo<br>González</h1>
+  <p class="role">Video editor</p>
   <div class="btns"><a class="btn main" href="#trabajos">Ver trabajos</a><a class="btn" href="#contacto">Contacto</a></div>
-  <div class="tl" aria-hidden="true">
-    <div class="row"><b>V2</b><div class="lane v2"><span class="gap" style="flex:1"></span><span style="flex:3">B-roll</span><span class="gap" style="flex:.5"></span><span style="flex:2">Títulos</span><span style="flex:1.5">B-roll</span></div></div>
-    <div class="row"><b>V1</b><div class="lane v1"><span style="flex:3">Entrevista</span><span style="flex:2">Plano 2</span><span style="flex:4">Entrevista</span><span style="flex:2">Cierre</span></div></div>
-    <div class="row"><b>A1</b><div class="lane a1"><span style="flex:6">Música</span><span style="flex:5">Música</span></div></div>
-    <div class="head"></div>
-  </div>
 </section>
+</main>
 
+<div class="strip" aria-hidden="true">
+  <div class="holes"></div>
+  <div class="band"><div class="run" id="run"></div></div>
+</div>
+
+<main>
 <section id="sobre-mi">
-  <h2>SOBRE MÍ</h2>
-  <div class="about">
-    <p>Soy editor de video freelance. Me dedico a armar videos con buen ritmo, que se entiendan rápido y se sientan cuidados, tanto en formato largo como en piezas cortas para redes.</p>
-    <p>Trabajo con clientes que me pasan el material en bruto y necesitan un video listo para publicar. Me gusta cuidar los cortes, el sonido y los detalles que hacen que la gente llegue hasta el final.</p>
-  </div>
+  <h2>Sobre mí</h2>
+  <p>Soy editor de video freelance. Me dedico a armar videos con buen ritmo, que se entiendan rápido y se sientan cuidados, tanto en formato largo como en piezas cortas para redes.</p>
+  <p>Trabajo con clientes que me pasan el material en bruto y necesitan un video listo para publicar. Me gusta cuidar los cortes, el sonido y los detalles que hacen que la gente llegue hasta el final.</p>
 </section>
 
 <section id="servicios">
   <h2>Servicios</h2>
   <div class="list">
-    <div class="item"><h3>Videos largos</h3><p>Edición de videos horizontales de hasta 15 minutos: armado de la historia, cortes, música, subtítulos y color básico.</p></div>
-    <div class="item"><h3>Reels y TikToks</h3><p>Videos verticales dinámicos, con subtítulos, zooms y efectos simples, pensados para captar atención desde el primer segundo.</p></div>
-    <div class="item"><h3>Subtítulos y retoques</h3><p>Subtitulado, limpieza de audio y ajustes sobre videos que ya tenés grabados.</p></div>
+    <div class="item"><em>01</em><h3>Videos largos</h3><p>Edición de videos horizontales de hasta 15 minutos: armado de la historia, cortes, música, subtítulos y color básico.</p></div>
+    <div class="item"><em>02</em><h3>Reels y TikToks</h3><p>Videos verticales dinámicos, con subtítulos, zooms y efectos simples, pensados para captar atención desde el primer segundo.</p></div>
+    <div class="item"><em>03</em><h3>Subtítulos y retoques</h3><p>Subtitulado, limpieza de audio y ajustes sobre videos que ya tenés grabados.</p></div>
   </div>
 </section>
 
 <section id="proceso">
   <h2>Proceso de trabajo</h2>
   <div class="steps">
-    <div class="step"><h3>Brief y referencias</h3><p>Me contás la idea, el objetivo y qué estilo buscás. Con eso definimos el rumbo.</p></div>
-    <div class="step"><h3>Primera versión</h3><p>Reviso el material, selecciono lo mejor y te entrego un primer corte.</p></div>
-    <div class="step"><h3>Revisión</h3><p>Hacemos los ajustes que necesites hasta que el video quede como lo imaginaste.</p></div>
-    <div class="step"><h3>Entrega final</h3><p>Recibís el archivo listo para publicar, en el formato que necesites.</p></div>
+    <div class="step"><em>01</em><h3>Brief y referencias</h3><p>Me contás la idea, el objetivo y qué estilo buscás. Con eso definimos el rumbo.</p></div>
+    <div class="step"><em>02</em><h3>Primera versión</h3><p>Reviso el material, selecciono lo mejor y te entrego un primer corte.</p></div>
+    <div class="step"><em>03</em><h3>Revisión</h3><p>Hacemos los ajustes que necesites hasta que el video quede como lo imaginaste.</p></div>
+    <div class="step"><em>04</em><h3>Entrega final</h3><p>Recibís el archivo listo para publicar, en el formato que necesites.</p></div>
   </div>
 </section>
 
@@ -155,18 +153,21 @@ footer{max-width:1080px;margin:80px auto 0;padding:20px 20px 40px;border-top:1px
 </section>
 </main>
 
-<footer>© 2026 Pablo González · Editor de video</footer>
+<footer>© 2026 Pablo González · Video editor</footer>
 
 <script>
 // ==== EDITÁ ESTO CON TUS DATOS ====
 var CONTACT = { email: "tu-email@ejemplo.com", instagram: "tu.usuario" };
-// formato: "h" horizontal, "v" vertical. Poné el link de tu video en url (YouTube, Drive, Instagram...)
+// format: "h" horizontal, "v" vertical. url: link de tu video (YouTube, Drive, Instagram...)
+// thumb (opcional): nombre de una imagen que subas al repositorio, por ejemplo "miniatura1.jpg"
 var WORKS = [
-  { title: "Título del video 1", type: "Video largo · 15 min", format: "h", url: "#" },
-  { title: "Título del video 2", type: "Reel", format: "v", url: "#" },
-  { title: "Título del video 3", type: "TikTok", format: "v", url: "#" },
-  { title: "Título del video 4", type: "Video largo", format: "h", url: "#" }
+  { title: "Título del video 1", type: "Video largo · 15 min", format: "h", url: "#", thumb: "" },
+  { title: "Título del video 2", type: "Reel", format: "v", url: "#", thumb: "" },
+  { title: "Título del video 3", type: "TikTok", format: "v", url: "#", thumb: "" },
+  { title: "Título del video 4", type: "Video largo", format: "h", url: "#", thumb: "" }
 ];
+// Palabras de la barra roja en movimiento
+var BANDA = ["Edición de video", "Reels", "TikTok", "Videos largos", "Subtítulos", "Motion"];
 // ==================================
 (function(){
   var box = document.getElementById("works");
@@ -174,17 +175,30 @@ var WORKS = [
     var a = document.createElement("a");
     a.className = "work" + (w.format === "v" ? " vert" : "");
     a.href = w.url; a.target = "_blank"; a.rel = "noopener";
-    var t = document.createElement("div"); t.className = "thumb"; t.textContent = "0" + (i + 1);
+    var t = document.createElement("div"); t.className = "thumb";
+    if (w.thumb) { var im = document.createElement("img"); im.src = w.thumb; im.alt = w.title; t.appendChild(im); }
+    else { t.textContent = "0" + (i + 1); }
     var c = document.createElement("div"); c.className = "cap";
     var h = document.createElement("h3"); h.textContent = w.title;
-    var p = document.createElement("span"); p.className = "muted"; p.textContent = w.type;
+    var p = document.createElement("span"); p.textContent = w.type;
     c.appendChild(h); c.appendChild(p); a.appendChild(t); a.appendChild(c); box.appendChild(a);
   });
   var m = document.getElementById("mail"); m.href = "mailto:" + CONTACT.email; m.textContent = CONTACT.email;
   var ig = document.getElementById("ig"); ig.href = "https://instagram.com/" + CONTACT.instagram; ig.textContent = "@" + CONTACT.instagram;
 
+  var run = document.getElementById("run");
+  for (var g = 0; g < 2; g++) {
+    for (var r = 0; r < 3; r++) {
+      BANDA.forEach(function(txt){
+        var s = document.createElement("span"); s.textContent = txt;
+        var b = document.createElement("b"); b.textContent = "\u2726";
+        run.appendChild(s); run.appendChild(b);
+      });
+    }
+  }
+
   var tc = document.getElementById("tc"), prog = document.getElementById("prog");
-  var TOTAL = 15 * 60 * 24; // 15 minutos a 24 fps
+  var TOTAL = 15 * 60 * 24;
   function pad(n){ return (n < 10 ? "0" : "") + n; }
   function update(){
     var max = document.documentElement.scrollHeight - window.innerHeight;
